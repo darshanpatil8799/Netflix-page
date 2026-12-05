@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streamix | Unlimited movies, shows and more</title>
+<meta name="description" content="Watch anywhere. Cancel anytime. Unlimited movies, shows and more.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">STREAMIX</a>
+  <div class="nav-right">
+    <select class="lang" aria-label="Language"><option>English</option><option>हिन्दी</option><option>मराठी</option></select>
+    <a class="btn btn-red btn-sm" href="#join">Sign In</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="mosaic" id="mosaic" aria-hidden="true"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <h1>Unlimited movies, shows, and more</h1>
+    <p class="hero-sub">Starts at ₹149. Cancel anytime.</p>
+    <p class="hero-ask">Ready to watch? Enter your email to create or restart your membership.</p>
+    <form class="signup" id="signup" novalidate>
+      <div class="field">
+        <input type="email" id="email" placeholder=" " autocomplete="email" required>
+        <label for="email">Email address</label>
+      </div>
+      <button class="btn btn-red btn-lg" type="submit">Get Started <span class="chev">›</span></button>
+    </form>
+    <p class="form-msg" id="msg" role="status"></p>
+  </div>
+  <div class="curve"></div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="row-head"><h2>Trending Now</h2>
+      <div class="arrows"><button class="arrow" data-dir="-1" aria-label="Scroll left">‹</button><button class="arrow" data-dir="1" aria-label="Scroll right">›</button></div>
+    </div>
+    <div class="scroller" id="trending"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>More Reasons to Join</h2>
+    <div class="reasons">
+      <article class="reason reveal"><h3>Enjoy on your TV</h3><p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p><span class="ico">📺</span></article>
+      <article class="reason reveal"><h3>Download your shows to watch offline</h3><p>Save your favourites easily and always have something to watch.</p><span class="ico">⬇️</span></article>
+      <article class="reason reveal"><h3>Watch everywhere</h3><p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p><span class="ico">🌍</span></article>
+      <article class="reason reveal"><h3>Create profiles for kids</h3><p>Send kids on adventures with their favourite characters in a space made just for them.</p><span class="ico">🧒</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details class="reveal"><summary>What is Streamix?</summary><div>Streamix is a streaming service with an award-winning selection of series, films, documentaries and more on thousands of internet-connected devices. Watch as much as you want, whenever you want, with no ads.</div></details>
+      <details class="reveal"><summary>How much does Streamix cost?</summary><div>Watch on your phone, tablet, smart TV or laptop for one flat monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</div></details>
+      <details class="reveal"><summary>Where can I watch?</summary><div>Anywhere, anytime. Sign in on any device from the web or the app, and pick up right where you left off.</div></details>
+      <details class="reveal"><summary>How do I cancel?</summary><div>Streamix is flexible. There are no annoying contracts and no commitments. Cancel online in two clicks.</div></details>
+          </div>
+    <p class="hero-ask center">Ready to watch? Enter your email to create or restart your membership.</p>
+    <form class="signup" id="signup2" novalidate>
+      <div class="field"><input type="email" placeholder=" " required><label>Email address</label></div>
+      <button class="btn btn-red btn-lg" type="submit">Get Started <span class="chev">›</span></button>
+    </form>
+    <p class="form-msg" id="msg2" role="status"></p>
+  </div>
+</section>
+
+<footer class="foot" id="join">
+  <div class="wrap">
+    <p>Questions? Call 000-800-000-0000 (demo number)</p>
+    <ul><li>FAQ</li><li>Help Centre</li><li>Account</li><li>Media Centre</li><li>Investor Relations</li><li>Jobs</li><li>Ways to Watch</li><li>Terms of Use</li><li>Privacy</li><li>Cookie Preferences</li><li>Corporate Information</li><li>Contact Us</li></ul>
+    <p class="small">Streamix is an original demo brand made for demonstration. All titles shown are fictional.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
